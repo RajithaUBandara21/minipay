@@ -19,6 +19,7 @@ Node.js, Express, better-sqlite3, Jest + supertest for tests.
 - Use parameterised SQL only.
 - No real customer data in tests.
 
+
 ## Workflow
 - Write or update tests for every change.
 - Keep changes small; explain what you changed.
